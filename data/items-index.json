@@ -1,13 +1,13 @@
 {
  "suppliers": {
   "motion-canada": {
-   "count": 12744,
+   "count": 13261,
    "files": [
     "data/items/motion-canada-6.json",
     "data/items/motion-canada-7.json"
    ],
-   "updated": "2026-12-17T21:14:42+00:00"
+   "updated": "2026-12-17T22:30:56+00:00"
   }
  },
- "generated": "2026-12-17T21:14:42+00:00"
+ "generated": "2026-12-17T22:30:56+00:00"
 }
