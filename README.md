@@ -1,7 +1,7 @@
 # SUPPLIERS2
 
 Mechanical and electrical supplier catalogue overflow for British Columbia.
-Feeds SlipCurve Estimating (Landbraid Consulting) merged with SUPPLIERS1:
+Feeds SlipCurve Estimating (Ferralith Consulting) merged with SUPPLIERS1:
 the loader concatenates each supplier's part files across both repos.
 
 Layout matches SUPPLIERS1: `data/items-index.json` plus part files under
